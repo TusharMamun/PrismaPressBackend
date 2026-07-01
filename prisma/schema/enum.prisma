@@ -1,0 +1,9 @@
+enum ActiveStatus{
+    Active
+    Blocked
+}
+enum Role{
+    USER
+AUTHOR
+ADMIN
+}
